@@ -18,7 +18,7 @@ By December 2025, the project took a leap forward. I integrated **Model Context 
   - **Severity (S)**: Critical errors are prioritized.
 - **🤖 MCP Integration**: Seamlessly connect your logs to AI tools like Claude for automated troubleshooting and analysis.
 - **🌐 Web Interface**: A clean, Bulma-powered dashboard to visualize logs and host health in real-time.
-- **📦 OpenWrt Ready**: Native support for building as an OpenWrt package, making it perfect for custom firmware routers.
+- **📦 Single Binary**: Web assets are embedded, so a build is one self-contained executable with no runtime dependencies besides a C-built SQLite.
 
 ## 🛠️ Usage
 
@@ -28,6 +28,14 @@ To start the syslog and web server:
 go run .
 ```
 The web interface will be available at `http://localhost:8080`.
+
+Environment variables:
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `HOSTLOG_DB_PATH` | `logs.db` | SQLite database path |
+| `HOSTLOG_SYSLOG_PORT` | `514` | Syslog listen port (TCP and UDP) |
+| `HOSTLOG_HTTP_PORT` | `8080` | Web UI listen port |
 
 ### MCP Server
 To run as an MCP server (via stdio):

@@ -76,7 +76,7 @@ func main() {
 		httpPort = "8080"
 	}
 
-	go StartHTTPServer("8080", staticFiles)
+	go StartHTTPServer(httpPort, staticFiles)
 
 	server.Wait()
 }

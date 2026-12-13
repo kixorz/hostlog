@@ -1,0 +1,11 @@
+# build output
+/hostlog
+/dist/
+
+# local data
+*.db
+
+# editor / OS
+.idea/
+.DS_Store
+*.save
